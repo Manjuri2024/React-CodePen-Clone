@@ -6,6 +6,8 @@
     "@fortawesome/fontawesome-svg-core": "^6.5.2",
     "@fortawesome/free-solid-svg-icons": "^6.5.2",
     "@fortawesome/react-fontawesome": "^0.2.2",
+    "ajv": "^8.20.0",
+    "ajv-keywords": "^5.1.0",
     "codemirror": "^5.65.21",
     "react": "^17.0.2",
     "react-codemirror2": "^7.2.1",
